@@ -1,0 +1,7 @@
+# Local materials kept on disk but not published
+/Code/
+/pdf/
+/text/
+
+# Lake build artifacts and dependencies
+/.lake/

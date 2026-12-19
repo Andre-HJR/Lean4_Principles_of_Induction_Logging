@@ -1,0 +1,11 @@
+name = "induction"
+version = "0.1.0"
+defaultTargets = ["Chapter1"]
+
+[[require]]
+name = "mathlib"
+path = "../mathlib4"
+
+[[lean_lib]]
+name = "Chapter1"
+globs = ["Chapter1", "Chapter1.*"]
